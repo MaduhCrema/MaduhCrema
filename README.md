@@ -4,11 +4,11 @@
 
 # M A D U
 
-**computer scientist · IT analyst · developer**
+**computer scientist · IT analyst**
 
-<sub>✦ infrastructure · automation · development ✦</sub>
+<sub>✦ software · infrastructure · automation ✦</sub>
 
-*an archive of things I build, learn and explore.*
+*building, integrating and understanding systems.*
 
 </div>
 
@@ -18,21 +18,21 @@
 
 Olá! Sou **Maria Eduarda Crema Carlos**, formada em Ciência da Computação pela Universidade Estadual do Oeste do Paraná (Unioeste).
 
-Atualmente trabalho como **analista de TI na Unioeste**, na área de infraestrutura. Minha rotina envolve administração de ambientes Linux, Docker, automação de processos e integrações com n8n, além de monitoramento utilizando Prometheus e Grafana.
+Atuo como **Analista de TI na área de infraestrutura da Unioeste**, trabalhando com ambientes Linux, Docker, automação de processos, integração de sistemas e monitoramento com Prometheus e Grafana.
 
-Minha trajetória começou pelo desenvolvimento de software, especialmente com aplicações web e projetos full-stack. Hoje, tenho explorado cada vez mais a integração entre desenvolvimento e infraestrutura — gosto de entender como as coisas funcionam por trás das aplicações e encontrar maneiras de torná-las mais eficientes.
+Também tenho experiência em **desenvolvimento de software**, com aplicações full-stack, sistemas corporativos e soluções envolvendo Java, Spring Boot, Vue.js e Python.
 
-Fora da rotina de trabalho, continuo explorando robótica, automação e novas tecnologias.
+Meu interesse está na interseção entre software e infraestrutura: desenvolver aplicações, integrar serviços e compreender os sistemas que sustentam essas soluções.
 
 <div align="right">
- <img src="./baixados (2).png" width="135"/>
+<img src="./baixados (2).png" width="135"/>
 </div>
 
 ---
 
 ### ✦ `$ cat /etc/stack`
 
-*Tools and technologies I work with.*
+*Technologies and tools across my work and projects.*
 
 **INFRASTRUCTURE & AUTOMATION**
 
@@ -47,19 +47,20 @@ Fora da rotina de trabalho, continuo explorando robótica, automação e novas t
 **PROGRAMMING & DEVELOPMENT**
 
 <p>
+<img src="https://img.shields.io/badge/Java-292929?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-292929?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-292929?style=flat-square&logo=javascript&logoColor=white"/>
 <img src="https://img.shields.io/badge/TypeScript-292929?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-292929?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vue.js-292929?style=flat-square&logo=vuedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-292929?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-292929?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-292929?style=flat-square&logo=react&logoColor=white"/>
 </p>
 
-**DATABASES & OTHER TOOLS**
+**DATABASES & INTEGRATION**
 
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-292929?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-292929?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-292929?style=flat-square&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-292929?style=flat-square&logo=supabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-292929?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
@@ -71,7 +72,7 @@ Fora da rotina de trabalho, continuo explorando robótica, automação e novas t
 
 ### ☾ `$ ls ~/currently_studying`
 
-Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distribuídos.
+Exploring infrastructure, distributed systems and cloud environments.
 
 - Kubernetes & container orchestration
 - OpenStack & private cloud
@@ -93,37 +94,34 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 
 ### ✧ `$ ls ~/projects`
 
-*Some projects from my journey.*
+*Selected projects across software, infrastructure and robotics.*
 
 | PROJECT | DESCRIPTION |
 |:--|:--|
-| [**LiDAR Mapping**](https://github.com/MaduhCrema?tab=repositories) | Mapeamento e localização utilizando LiDAR embarcado em um robô de pequeno porte, com foco na geração de mapas bidimensionais. |
-| [**Vue + Quasar Dashboard**](https://github.com/MaduhCrema/vue-quasar-user-dashboard) | Dashboard com autenticação, controle de sessão, visualizações com Highcharts e operações CRUD. |
-| [**Robot Movement Control**](https://github.com/MaduhCrema/Pibot) | Controle de movimentação de robô por joystick web, utilizando Python e JavaScript para comunicação em tempo real. |
-| [**Genetic Algorithm**](https://github.com/MaduhCrema/ALGORITMO_GENETICO) | Implementação de algoritmo genético em Python. |
+| [**LiDAR Mapping**](https://github.com/MaduhCrema/Mapeamento-de-ambiente-utilizando-sensor-LiDAR-2D) | Sistema de aquisição e processamento de dados LiDAR para mapeamento bidimensional de ambientes. |
+| [**B-Spline Surface Modeler**](https://github.com/MaduhCrema/Modelador-de-Superficies-B-Splines) | Aplicação interativa para modelagem e edição de superfícies 3D utilizando B-Splines. |
+| [**Vue + Quasar Dashboard**](https://github.com/MaduhCrema/vue-quasar-user-dashboard) | Dashboard com autenticação, gerenciamento de usuários, operações CRUD e visualizações com Highcharts. |
+| [**PiBot 2.0**](https://github.com/MaduhCrema/Pibot-2.0) | Projeto de controle de robô por interface web, integrando Python e hardware. |
 
 ---
 
 ### ✦ `$ cat ~/interests.txt`
 
-Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experimentação e criatividade.
+Beyond my day-to-day work, I enjoy exploring projects that combine technical challenges and creativity.
 
-- Robótica e sistemas embarcados.
-- Automação e integração de sistemas.
-- Desenvolvimento de aplicações web voltada para design criativo.
+- Robotics & embedded systems.
+- Software architecture & system integration.
+- Infrastructure automation & observability.
+- Creative web development.
 
 <div align="right">
-
 <img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
-
 </div>
 
 ---
 
-
-
 <div align="center">
- 
+
 ### ✦ `$ ping madu`
 
 <a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174">
