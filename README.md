@@ -116,9 +116,7 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 
 <div align="right">
 
-<img src="./baixados (2).png" width="105"/>
-
-<sub>powered by curiosity and a little too much coffee.</sub>
+<img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
 
 </div>
 
