@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./baixados (1).png" width="135" alt="Snoopy at the computer"/>
+<img src="./baixados (1).png" width="135"/>
 
 # M A D U
 
@@ -81,7 +81,7 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 </td>
 <td width="38%" align="center" valign="center">
 
-<img src="./05176f00d3872283b96209b54e6dae25.png" width="130" alt="Snoopy studying"/>
+<img src="./05176f00d3872283b96209b54e6dae25.png" width="130"/>
 
 <sub>slow progress is still progress.</sub>
 
@@ -104,7 +104,7 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 
 ---
 
-### ☕ `$ cat ~/interests.txt`
+### ✦ `$ cat ~/interests.txt`
 
 Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experimentação e criatividade.
 
@@ -116,7 +116,7 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 
 <div align="right">
 
-<img src="./assets/snoopy-coffee.png" width="105" alt="Snoopy having coffee"/>
+<img src="./baixados (2).png" width="105"/>
 
 <sub>powered by curiosity and a little too much coffee.</sub>
 
