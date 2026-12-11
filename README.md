@@ -6,9 +6,7 @@
 
 **computer scientist · IT analyst · developer**
 
-<sub>✦ infrastructure &nbsp;·&nbsp; automation &nbsp;·&nbsp; development ✦</sub>
-
-<br>
+<sub>✦ infrastructure · automation · development ✦</sub>
 
 *an archive of things I build, learn and explore.*
 
@@ -16,7 +14,7 @@
 
 ---
 
-### ☾ 01. about me
+### ☾ `$ whoami`
 
 Olá! Sou **Maria Eduarda Crema Carlos**, formada em Ciência da Computação pela Universidade Estadual do Oeste do Paraná (Unioeste).
 
@@ -32,7 +30,7 @@ Fora da rotina de trabalho, continuo explorando robótica, automação e novas t
 
 ---
 
-### ✦ 02. technology stack
+### ✦ `$ cat /etc/stack`
 
 *Tools and technologies I work with.*
 
@@ -71,7 +69,7 @@ Fora da rotina de trabalho, continuo explorando robótica, automação e novas t
 <tr>
 <td width="62%" valign="top">
 
-### ☾ 03. currently learning
+### ☾ `$ ls ~/currently_studying`
 
 Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distribuídos.
 
@@ -93,9 +91,9 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 
 ---
 
-### ✧ 04. selected projects
+### ✧ `$ ls ~/projects`
 
-*Some projects that represent different parts of my journey.*
+*Some projects from my journey.*
 
 | PROJECT | DESCRIPTION |
 |:--|:--|
@@ -106,11 +104,9 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 
 ---
 
-### ☕ 05. a little more about me
+### ☕ `$ cat ~/interests.txt`
 
 Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experimentação e criatividade.
-
-Tenho interesse especial por:
 
 - Robótica e sistemas embarcados.
 - Automação e integração de sistemas.
@@ -118,7 +114,7 @@ Tenho interesse especial por:
 - Desenvolvimento de aplicações web.
 - Infraestrutura e ambientes Linux.
 
-<div align="center">
+<div align="right">
 
 <img src="./assets/snoopy-coffee.png" width="105" alt="Snoopy having coffee"/>
 
@@ -128,7 +124,7 @@ Tenho interesse especial por:
 
 ---
 
-### ✦ 06. find me elsewhere
+### ✦ `$ ping madu`
 
 <div align="center">
 
@@ -155,7 +151,7 @@ Tenho interesse especial por:
 
 <div align="center">
 
-### ☾ contributions
+### ☾ `$ git log --contributions`
 
 <img src="https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
 
