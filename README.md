@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./05176f00d3872283b96209b54e6dae25.png" width="135" alt="Snoopy at the computer"/>
+<img src="./baixados (1).png" width="135" alt="Snoopy at the computer"/>
 
 # M A D U
 
@@ -81,7 +81,7 @@ Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distri
 </td>
 <td width="38%" align="center" valign="center">
 
-<img src="./assets/snoopy-studying.png" width="130" alt="Snoopy studying"/>
+<img src="./05176f00d3872283b96209b54e6dae25.png" width="130" alt="Snoopy studying"/>
 
 <sub>slow progress is still progress.</sub>
 
