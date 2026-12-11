@@ -1,114 +1,91 @@
  <div align="center">
 
-<img src="./Captura de tela 2026-12-11 075612.png" width="100%" alt="Madu's vintage monochrome desktop"/>
+<img src="./assets/snoopy-computer.png" width="135" alt="Snoopy at the computer"/>
 
-</div>
+# M A D U
 
-**✦ COMPUTER SCIENTIST · IT ANALYST · DEVELOPER ✦**
+**computer scientist · IT analyst · developer**
 
-`code` · `infrastructure` · `creativity`
-
-</div>
-
----
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### ✧ `$ whoami`
-
-Oie! Sou **Maria Eduarda (Madu)**, tenho 24 anos e sou cientista da computação. ♡
-
-Sou analista de TI na **Unioeste**, trabalhando com infraestrutura e automação: servidores Linux, Docker, integrações com n8n e monitoramento com Prometheus e Grafana.
-
-Minha base é desenvolvimento e experiências anteriores como full-stack, então quase tudo que faço em infraestrutura acaba tendo um pouco de código.
-
-`currently building things & learning new things.`
-
-</td>
-<td width="42%" valign="top">
-
-### ✧ SYSTEM INFO
-
-| | |
-|:--|:--|
-| **USER** | Madu |
-| **ROLE** | IT Analyst |
-| **FIELD** | Infrastructure |
-| **BACKGROUND** | Full-stack |
-| **OS** | Linux |
-| **STATUS** | Learning... |
+<sub>✦ infrastructure &nbsp;·&nbsp; automation &nbsp;·&nbsp; development ✦</sub>
 
 <br>
 
-`✦` always curious.
+*an archive of things I build, learn and explore.*
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-### ✧ `$ cat /etc/stack`
+### ☾ 01. about me
 
-**01 — INFRASTRUCTURE & DEVOPS**
+Olá! Sou **Maria Eduarda Crema Carlos**, formada em Ciência da Computação pela Universidade Estadual do Oeste do Paraná (Unioeste).
+
+Atualmente trabalho como **analista de TI na Unioeste**, na área de infraestrutura. Minha rotina envolve administração de ambientes Linux, Docker, automação de processos e integrações com n8n, além de monitoramento utilizando Prometheus e Grafana.
+
+Minha trajetória começou pelo desenvolvimento de software, especialmente com aplicações web e projetos full-stack. Hoje, tenho explorado cada vez mais a integração entre desenvolvimento e infraestrutura — gosto de entender como as coisas funcionam por trás das aplicações e encontrar maneiras de torná-las mais eficientes.
+
+Fora da rotina de trabalho, continuo explorando robótica, automação e novas tecnologias.
+
+<div align="right">
+<sub>✧ currently building my own path. ✧</sub>
+</div>
+
+---
+
+### ✦ 02. technology stack
+
+*Tools and technologies I work with.*
+
+**INFRASTRUCTURE & AUTOMATION**
 
 <p>
-<img src="https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Prometheus-222222?style=flat-square&logo=prometheus&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Grafana-222222?style=flat-square&logo=grafana&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/n8n-222222?style=flat-square&logo=n8n&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Kubernetes-222222?style=flat-square&logo=kubernetes&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/OpenStack-222222?style=flat-square&logo=openstack&logoColor=eeeeee"/>
+<img src="https://img.shields.io/badge/Linux-292929?style=flat-square&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-292929?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-292929?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prometheus-292929?style=flat-square&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-292929?style=flat-square&logo=grafana&logoColor=white"/>
 </p>
 
-**02 — DEVELOPMENT**
+**PROGRAMMING & DEVELOPMENT**
 
 <p>
-<img src="https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Java-222222?style=flat-square&logo=openjdk&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=eeeeee"/>
+<img src="https://img.shields.io/badge/JavaScript-292929?style=flat-square&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-292929?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-292929?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-292929?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-292929?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-292929?style=flat-square&logo=react&logoColor=white"/>
 </p>
 
-**03 — DATABASES**
+**DATABASES & OTHER TOOLS**
 
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=eeeeee"/>
-<img src="https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=eeeeee"/>
+<img src="https://img.shields.io/badge/PostgreSQL-292929?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-292929?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-292929?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
 ---
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="62%" valign="top">
 
-### ✧ `$ ls ~/currently_studying`
+### ☾ 03. currently learning
 
-```text
-📁 learning/
- ├── Kubernetes
- ├── OpenStack
- ├── Linux fundamentals
- └── DevOps & observability
-```
+Atualmente tenho direcionado meus estudos para infraestrutura e ambientes distribuídos.
+
+- Kubernetes & container orchestration
+- OpenStack & private cloud
+- Linux administration
+- DevOps & observability
 
 </td>
-<td width="50%" valign="top">
+<td width="38%" align="center" valign="center">
 
-### ✧ `$ ls ~/interests`
+<img src="./assets/snoopy-studying.png" width="130" alt="Snoopy studying"/>
 
-```text
-✦ Infrastructure
-✦ Automation
-✦ Robotics
-✦ Web development
-✦ Technology & accessibility
-```
+<sub>slow progress is still progress.</sub>
 
 </td>
 </tr>
@@ -116,51 +93,76 @@ Minha base é desenvolvimento e experiências anteriores como full-stack, então
 
 ---
 
-### ✧ `$ ls ~/projects`
+### ✧ 04. selected projects
+
+*Some projects that represent different parts of my journey.*
 
 | PROJECT | DESCRIPTION |
 |:--|:--|
-| **LiDAR Mapping** | Mapping and localization using LiDAR on a small robot. |
-| **Infrastructure & Automation** | System integrations, automation and monitoring. |
-| **Web Development** | Full-stack applications and interfaces. |
-| **Robotics** | Programming, electronics and experimental projects. |
-| **Accessibility** | Technology and 3D modeling for accessibility. |
+| [**LiDAR Mapping**](https://github.com/MaduhCrema?tab=repositories) | Mapeamento e localização utilizando LiDAR embarcado em um robô de pequeno porte, com foco na geração de mapas bidimensionais. |
+| [**Vue + Quasar Dashboard**](https://github.com/MaduhCrema/vue-quasar-user-dashboard) | Dashboard com autenticação, controle de sessão, visualizações com Highcharts e operações CRUD. |
+| [**Robot Movement Control**](https://github.com/MaduhCrema/Pibot) | Controle de movimentação de robô por joystick web, utilizando Python e JavaScript para comunicação em tempo real. |
+| [**Genetic Algorithm**](https://github.com/MaduhCrema/ALGORITMO_GENETICO) | Implementação de algoritmo genético em Python. |
 
 ---
 
-### ✧ `$ ping madu`
+### ☕ 05. a little more about me
+
+Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experimentação e criatividade.
+
+Tenho interesse especial por:
+
+- Robótica e sistemas embarcados.
+- Automação e integração de sistemas.
+- Tecnologia aplicada à acessibilidade.
+- Desenvolvimento de aplicações web.
+- Infraestrutura e ambientes Linux.
+
+<div align="center">
+
+<img src="./assets/snoopy-coffee.png" width="105" alt="Snoopy having coffee"/>
+
+<sub>powered by curiosity and a little too much coffee.</sub>
+
+</div>
+
+---
+
+### ✦ 06. find me elsewhere
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174">
-<img src="https://img.shields.io/badge/LINKEDIN-222222?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-292929?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://x.com/madu_log">
-<img src="https://img.shields.io/badge/X-222222?style=for-the-badge&logo=x&logoColor=white"/>
+<img src="https://img.shields.io/badge/X-292929?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 <a href="https://instagram.com/eduarda.crema">
-<img src="https://img.shields.io/badge/INSTAGRAM-222222?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-292929?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 <a href="mailto:eduardacremacarlos2016@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-222222?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-292929?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br><br>
 
-`♡ thanks for stopping by!`
+<sub>✧ open to new ideas, collaborations and interesting projects. ✧</sub>
 
 </div>
 
 ---
 
-### ✧ `$ git log --contributions`
-
 <div align="center">
 
-<img src="https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation"/>
+### ☾ contributions
+
+<img src="https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution animation"/>
 
 <br>
 
-<sub>made with ♡, curiosity & a little bit of nostalgia.</sub>
+✦ ──────────────── ☾ ──────────────── ✦
+
+<sub>thanks for visiting my little corner of the internet.</sub>
 
 </div>
