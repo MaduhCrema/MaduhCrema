@@ -110,11 +110,9 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 
 - Robótica e sistemas embarcados.
 - Automação e integração de sistemas.
-- Tecnologia aplicada à acessibilidade.
-- Desenvolvimento de aplicações web.
-- Infraestrutura e ambientes Linux.
+- Desenvolvimento de aplicações web voltada para design criativo.
 
-<div align="right">
+<div align="left">
 
 <img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
 
@@ -160,6 +158,3 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 <sub>thanks for visiting my little corner of the internet.</sub>
 
 </div>
- <div align="left">
-
-<img src="./c2a7afdb81bc8f1317a99af3cbbef7e0 (1).png" width="135"/>
