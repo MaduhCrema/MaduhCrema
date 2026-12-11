@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./assets/9b9cee880226ac69aec3e7fbc39f2754.png" width="135" alt="Snoopy at the computer"/>
+<img src="./9b9cee880226ac69aec3e7fbc39f2754.png" width="135" alt="Snoopy at the computer"/>
 
 # M A D U
 
