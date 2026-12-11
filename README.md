@@ -105,12 +105,6 @@ Exploring infrastructure, distributed systems and cloud environments.
 
 ---
 
-<div align="left">
-<img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
-</div>
-
----
-
 <div align="center">
 
 ### ✦ `$ ping madu`
