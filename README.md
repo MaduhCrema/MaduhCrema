@@ -105,16 +105,7 @@ Exploring infrastructure, distributed systems and cloud environments.
 
 ---
 
-### ✦ `$ cat ~/interests.txt`
-
-Beyond my day-to-day work, I enjoy exploring projects that combine technical challenges and creativity.
-
-- Robotics & embedded systems.
-- Software architecture & system integration.
-- Infrastructure automation & observability.
-- Creative web development.
-
-<div align="right">
+<div align="left">
 <img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
 </div>
 
