@@ -160,3 +160,6 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 <sub>thanks for visiting my little corner of the internet.</sub>
 
 </div>
+ <div align="left">
+
+<img src="./c2a7afdb81bc8f1317a99af3cbbef7e0 (1).png" width="135"/>
