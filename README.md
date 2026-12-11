@@ -26,6 +26,7 @@ Fora da rotina de trabalho, continuo explorando robótica, automação e novas t
 
 <div align="right">
 <sub>✧ currently building my own path. ✧</sub>
+ <img src="./baixados (2).png" width="135"/>
 </div>
 
 ---
