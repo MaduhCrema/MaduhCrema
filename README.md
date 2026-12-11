@@ -25,8 +25,9 @@ Minha trajetória começou pelo desenvolvimento de software, especialmente com a
 Fora da rotina de trabalho, continuo explorando robótica, automação e novas tecnologias.
 
 <div align="right">
-<sub>✧ currently building my own path. ✧</sub>
  <img src="./baixados (2).png" width="135"/>
+
+ <sub>✧ currently building my own path. ✧</sub>
 </div>
 
 ---
