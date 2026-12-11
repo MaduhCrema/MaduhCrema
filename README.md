@@ -120,9 +120,11 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 
 ---
 
-### ✦ `$ ping madu`
 
-<div align="left">
+
+<div align="center">
+ 
+### ✦ `$ ping madu`
 
 <a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174">
 <img src="https://img.shields.io/badge/LinkedIn-292929?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -136,8 +138,6 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 <a href="mailto:eduardacremacarlos2016@gmail.com">
 <img src="https://img.shields.io/badge/Email-292929?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<br><br>
 
 <sub>✧ open to new ideas, collaborations and interesting projects. ✧</sub>
 
