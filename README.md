@@ -1,38 +1,111 @@
-### $ whoami
+&#x20;\<div align="center">
 
-Oie, me chamo Maria Eduarda (Madu), tenho 24 anos e sou cientista da computação 👩‍💻
+\<img src="./madu-github-banner.png" width="100%" alt="Madu — developer, infrastructure and dreams"/>
 
-Sou analista de TI na Unioeste e trabalho com infraestrutura e automação: servidores Linux, Docker, integrações com n8n e monitoramento com Prometheus e Grafana. Minha base é desenvolvimento e experiências anteriores é como full-stack, então quase tudo que faço em infra acaba tendo um pouco de código.
+\<br>
 
-### $ cat /etc/stack
+**✦ COMPUTER SCIENTIST · IT ANALYST · DEVELOPER ✦**
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Linux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" alt="Prometheus" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg">
-  <img align="center" alt="Grafana" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg">
-  <img align="center" alt="Node.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="MongoDB" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg">
-</div>
+`✧` code · infrastructure · creativity `✧`
 
-### $ ls ~/estudando
+\</div>
 
-Kubernetes, nuvem privada (OpenStack) e fundamentos de Linux.
+---
 
-### $ ping madu
+### ✦ `$ whoami`
 
-<div>
-  <a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/madu_log" target="_blank"><img src="https://img.shields.io/badge/-X-%23000000?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://instagram.com/eduarda.crema" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="mailto:eduardacremacarlos2016@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</div>
+```text
+╭──────────────────────────────────────────────╮
+│  SYSTEM USER / PROFILE                        │
+╰──────────────────────────────────────────────╯
+```
 
-<br>
+Oie! Sou **Maria Eduarda (Madu)**, cientista da computação e analista de TI na **Unioeste**. ♡
 
-![Snake animation](https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg)
+Trabalho com infraestrutura, automação e desenvolvimento. No dia a dia, exploro servidores Linux, Docker, integrações com n8n e monitoramento com Prometheus e Grafana.
+
+Minha base é desenvolvimento full-stack, então gosto de unir código e infraestrutura para construir soluções e automatizar processos.
+
+`currently building things, learning things & breaking things (occasionally).`
+
+---
+
+### ✦ `$ cat /etc/stack`
+
+**01 — INFRASTRUCTURE & DEVOPS**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=eeeeee](https://img.shields.io/badge/Linux-222222?style=flat-square\&logo=linux\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/Docker-222222?style=flat-square&logo=docker&logoColor=eeeeee](https://img.shields.io/badge/Docker-222222?style=flat-square\&logo=docker\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/Prometheus-222222?style=flat-square&logo=prometheus&logoColor=eeeeee](https://img.shields.io/badge/Prometheus-222222?style=flat-square\&logo=prometheus\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/Grafana-222222?style=flat-square&logo=grafana&logoColor=eeeeee](https://img.shields.io/badge/Grafana-222222?style=flat-square\&logo=grafana\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/n8n-222222?style=flat-square&logo=n8n&logoColor=eeeeee](https://img.shields.io/badge/n8n-222222?style=flat-square\&logo=n8n\&logoColor=eeeeee)"/>
+\</p>
+
+**02 — DEVELOPMENT**
+
+\<p>
+\<img src="[https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=eeeeee](https://img.shields.io/badge/Node.js-222222?style=flat-square\&logo=nodedotjs\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript&logoColor=eeeeee](https://img.shields.io/badge/TypeScript-222222?style=flat-square\&logo=typescript\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/Java-222222?style=flat-square&logo=openjdk&logoColor=eeeeee](https://img.shields.io/badge/Java-222222?style=flat-square\&logo=openjdk\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=eeeeee](https://img.shields.io/badge/Python-222222?style=flat-square\&logo=python\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=eeeeee](https://img.shields.io/badge/React-222222?style=flat-square\&logo=react\&logoColor=eeeeee)"/>
+\</p>
+
+**03 — DATABASES**
+
+\<p>
+\<img src="[https://img.shields.io/badge/PostgreSQL-222222?style=flat-square&logo=postgresql&logoColor=eeeeee](https://img.shields.io/badge/PostgreSQL-222222?style=flat-square\&logo=postgresql\&logoColor=eeeeee)"/>
+\<img src="[https://img.shields.io/badge/MongoDB-222222?style=flat-square&logo=mongodb&logoColor=eeeeee](https://img.shields.io/badge/MongoDB-222222?style=flat-square\&logo=mongodb\&logoColor=eeeeee)"/>
+\</p>
+
+---
+
+### ✦ `$ ls ~/currently_studying`
+
+```text
+📁 learning/
+   ├── Kubernetes
+   ├── OpenStack · private cloud
+   ├── Linux fundamentals
+   └── DevOps & observability
+```
+
+---
+
+### ✦ `$ ls ~/projects`
+
+Some things I've been building and exploring:
+
+- **LiDAR Mapping** — mapping and localization with a small robot.
+- **Infrastructure & Automation** — integrations, automation and system monitoring.
+- **Web Development** — full-stack applications and interfaces.
+- **Robotics** — projects involving programming, electronics and experimentation.
+
+---
+
+### ✦ `$ ping madu`
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174](https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174)"> \<img src="[https://img.shields.io/badge/LINKEDIN-222222?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-222222?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://x.com/madu_log](https://x.com/madu_log)"> \<img src="[https://img.shields.io/badge/X-222222?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-222222?style=for-the-badge\&logo=x\&logoColor=white)"/> \</a> \<a href="[https://instagram.com/eduarda.crema](https://instagram.com/eduarda.crema)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-222222?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-222222?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a> \<a href="mailto\:eduardacremacarlos2016\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-222222?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-222222?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br>\<br>
+
+`♡ thanks for stopping by!`
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ✦ `$ git log --contributions`
+
+\<img src="[https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg](https://github.com/MaduhCrema/MaduhCrema/blob/output/github-contribution-grid-snake.svg)" width="100%" alt="Contribution snake animation"/>
+
+\<br>
+
+\<sub>made with ♡, curiosity & a little bit of nostalgia.\</sub>
+
+\</div>
