@@ -112,7 +112,7 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 - Automação e integração de sistemas.
 - Desenvolvimento de aplicações web voltada para design criativo.
 
-<div align="left">
+<div align="right">
 
 <img src="./7e9680c92662b1922b6cc6d8f63a533a.png" width="105"/>
 
@@ -122,7 +122,7 @@ Além de desenvolvimento e infraestrutura, gosto de projetos que envolvem experi
 
 ### ✦ `$ ping madu`
 
-<div align="center">
+<div align="left">
 
 <a href="https://www.linkedin.com/in/maria-eduarda-crema-carlos-673a13174">
 <img src="https://img.shields.io/badge/LinkedIn-292929?style=for-the-badge&logo=linkedin&logoColor=white"/>
