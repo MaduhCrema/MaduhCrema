@@ -122,10 +122,10 @@ jobs:
           if snake_count != 1:
               raise RuntimeError("Snake variable --cs not found.")
 
-          # Apply metallic shadow
+          # Apply metallic shadow without breaking animation CSS
           svg, filter_count = re.subn(
-              r'(\.s\{[^}]*)(\})',
-              r'\1filter:url(#chromeShadow);\2',
+              r'(\.s\{[^}]*?)(\})',
+              r'\1;filter:url(#chromeShadow);\2',
               svg,
               count=1
           )
