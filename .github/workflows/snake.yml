@@ -129,11 +129,16 @@ jobs:
                   "Snake CSS class .s was not found."
               )
 
-          # Restore write permission before updating the SVG
-          svg_path.chmod(0o644)
+          # Write customized SVG to a new temporary file
+          temp_path = svg_path.with_name("snake-chrome.svg")
           
-          # Save the customized SVG
-          svg_path.write_text(svg, encoding="utf-8")
+          temp_path.write_text(svg, encoding="utf-8")
+          
+          # Replace original SVG atomically
+          temp_path.replace(svg_path)
+          
+          print("Liquid Chrome successfully applied.")
+          print("Original SVG animations preserved.")
 
           print("Liquid Chrome successfully applied.")
           print("Original SVG animations preserved.")
