@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Generate animated contribution snake
+      # 1. Generate animated contribution snake
       - name: Generate snake
         uses: Platane/snk@v3
         with:
@@ -25,7 +25,14 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23C0C7D0&color_dots=%2317191D,%23272C33,%23434B55,%2376818D,%23D5DAE0
 
-      # Apply real Liquid Chrome SVG styling
+      # 2. Fix Docker-generated file permissions
+      - name: Fix generated file permissions
+        shell: bash
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
+          sudo chmod -R u+rwX dist
+
+      # 3. Apply Liquid Chrome effect
       - name: Apply Liquid Chrome effect
         shell: python
         run: |
@@ -42,10 +49,11 @@ jobs:
           <defs>
             <linearGradient
               id="chrome"
-              x1="0%"
-              y1="0%"
-              x2="100%"
-              y2="0%"
+              gradientUnits="userSpaceOnUse"
+              x1="-16"
+              y1="0"
+              x2="864"
+              y2="0"
             >
               <stop offset="0%" stop-color="#555D67"/>
               <stop offset="12%" stop-color="#DDE2E8"/>
@@ -92,7 +100,7 @@ jobs:
           </defs>
           """
 
-          # Insert SVG gradient and filter definitions
+          # Insert chrome definitions
           svg, root_count = re.subn(
               r'(<svg\b[^>]*>)',
               lambda m: m.group(1) + chrome_defs,
@@ -103,7 +111,7 @@ jobs:
           if root_count != 1:
               raise RuntimeError("SVG root element not found.")
 
-          # Replace the snake CSS variable with the chrome gradient
+          # Apply metallic gradient to the snake
           svg, snake_count = re.subn(
               r'--cs:[^;]+;',
               '--cs:url(#chrome);',
@@ -112,38 +120,26 @@ jobs:
           )
 
           if snake_count != 1:
-              raise RuntimeError(
-                  "Snake CSS variable --cs was not found."
-              )
+              raise RuntimeError("Snake variable --cs not found.")
 
-          # Apply metallic shadow to the animated snake elements
-          svg, style_count = re.subn(
+          # Apply metallic shadow
+          svg, filter_count = re.subn(
               r'(\.s\{[^}]*)(\})',
               r'\1filter:url(#chromeShadow);\2',
               svg,
               count=1
           )
 
-          if style_count != 1:
-              raise RuntimeError(
-                  "Snake CSS class .s was not found."
-              )
+          if filter_count != 1:
+              raise RuntimeError("Snake CSS class not found.")
 
-          # Write customized SVG to a new temporary file
-          temp_path = svg_path.with_name("snake-chrome.svg")
-          
-          temp_path.write_text(svg, encoding="utf-8")
-          
-          # Replace original SVG atomically
-          temp_path.replace(svg_path)
-          
-          print("Liquid Chrome successfully applied.")
-          print("Original SVG animations preserved.")
+          # Save customized SVG
+          svg_path.write_text(svg, encoding="utf-8")
 
-          print("Liquid Chrome successfully applied.")
-          print("Original SVG animations preserved.")
+          print("Liquid Chrome applied successfully!")
+          print("Original animation preserved!")
 
-      # Publish generated animation
+      # 4. Publish animation
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
