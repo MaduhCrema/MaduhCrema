@@ -132,7 +132,11 @@ Exploring infrastructure, distributed systems and cloud environments.
 
 ### ☾ `$ git log --contributions`
 
-<img src="https://raw.githubusercontent.com/MaduhCrema/MaduhCrema/output/github-contribution-grid-snake.svg?v=2" width="100%" alt="Silver GitHub contribution animation"/>
+<img
+  src="https://raw.githubusercontent.com/MaduhCrema/MaduhCrema/output/github-contribution-grid-snake.svg?v=3"
+  width="100%"
+  alt="Liquid Chrome GitHub contribution snake"
+/>
 
 <br>
 
