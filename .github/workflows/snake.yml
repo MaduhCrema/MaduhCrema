@@ -17,14 +17,86 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # 1. Generate the original animated snake
       - name: Generate snake
         uses: Platane/snk@v3
         with:
           github_user_name: MaduhCrema
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23C0C7D0&color_dots=%2317191D,%23272C33,%23434B55,%2376818D,%23D5DAE0
 
+      # 2. Apply Liquid Chrome styling to the snake
+      - name: Apply chrome effect
+        shell: python
+        run: |
+          import re
+          from pathlib import Path
+
+          svg_path = Path("dist/github-contribution-grid-snake.svg")
+          svg = svg_path.read_text(encoding="utf-8")
+
+          chrome_defs = """
+          <defs>
+            <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#555D67"/>
+              <stop offset="12%" stop-color="#DDE2E8"/>
+              <stop offset="25%" stop-color="#89939F"/>
+              <stop offset="42%" stop-color="#F8FAFC"/>
+              <stop offset="55%" stop-color="#AAB2BC"/>
+              <stop offset="72%" stop-color="#FFFFFF"/>
+              <stop offset="85%" stop-color="#7D8792"/>
+              <stop offset="100%" stop-color="#DCE1E7"/>
+            </linearGradient>
+
+            <filter id="chromeShadow"
+                    x="-40%" y="-40%"
+                    width="180%" height="180%">
+              <feGaussianBlur in="SourceAlpha"
+                              stdDeviation="1.2"
+                              result="blur"/>
+              <feOffset in="blur"
+                        dx="0.7" dy="1"
+                        result="shadow"/>
+              <feComponentTransfer in="shadow"
+                                   result="softShadow">
+                <feFuncA type="linear" slope="0.35"/>
+              </feComponentTransfer>
+              <feMerge>
+                <feMergeNode in="softShadow"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          """
+
+          # Insert chrome gradients without changing SVG animation
+          svg, count = re.subn(
+              r'(<svg\b[^>]*>)',
+              lambda match: match.group(1) + chrome_defs,
+              svg,
+              count=1
+          )
+
+          if count != 1:
+              raise RuntimeError("Could not locate SVG root element.")
+
+          # Replace only the snake's original fill color
+          svg, snake_count = re.subn(
+              r'fill="#C0C7D0"',
+              'fill="url(#chrome)" filter="url(#chromeShadow)"',
+              svg
+          )
+
+          if snake_count == 0:
+              raise RuntimeError(
+                  "Snake color not found. Check the generated SVG structure."
+              )
+
+          svg_path.write_text(svg, encoding="utf-8")
+
+          print(f"Chrome effect applied to {snake_count} SVG element(s).")
+
+      # 3. Publish the animated SVG
       - name: Publish snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
